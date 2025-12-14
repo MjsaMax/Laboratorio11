@@ -1,0 +1,31 @@
+SERVICE=order-service
+IMAGE=ghcr.io/mjsamax/order-service:20251214003719
+K8S_IMAGE=ghcr.io/mjsamax/order-service:20251214003719
+TAG=20251214003719
+K8S_VERSION=v1.32.2
+[i] usando daemon de minikube para que el cluster vea la imagen
+[OK] build in-minikube -> ghcr.io/mjsamax/order-service:20251214003719
+The push refers to repository [ghcr.io/mjsamax/order-service]
+cfa0df81b0a8: Preparing
+337b87197552: Preparing
+49620bdf9f44: Preparing
+80895f7a2d52: Preparing
+95ff10addc23: Preparing
+de9e5ed0ef49: Preparing
+602c1c97924f: Preparing
+644f9c869502: Preparing
+d3ed01caa084: Preparing
+77a2b55fbe8b: Preparing
+de9e5ed0ef49: Waiting
+602c1c97924f: Waiting
+644f9c869502: Waiting
+d3ed01caa084: Waiting
+77a2b55fbe8b: Waiting
+49620bdf9f44: Layer already exists
+95ff10addc23: Layer already exists
+80895f7a2d52: Layer already exists
+de9e5ed0ef49: Layer already exists
+602c1c97924f: Layer already exists
+644f9c869502: Layer already exists
+d3ed01caa084: Layer already exists
+77a2b55fbe8b: Layer already exists
